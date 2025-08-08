@@ -1,4 +1,3 @@
-Kristian	
-Germany	
+Filip	
 Meta Front-End course
 
